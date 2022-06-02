@@ -1,1 +1,1 @@
-Welcome to the Buffer-for-Ruby wiki!
+Welcome to the Binary-Ruby wiki!
